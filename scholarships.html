@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Scholarships - Scholar Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets.css/main.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <span>Scholar Hub</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="scholarships.html" class="nav-link active">Scholarships</a>
+                <a href="#" class="nav-link">How It Works</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="bloglisting.html" class="nav-link">Blog</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn-text">Login</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Listing Hero -->
+    <section class="listing-hero">
+        <div class="container text-center">
+            <h1>Explore Scholarships</h1>
+            <p>Discover global opportunities tailored to your goals and qualifications.</p>
+
+            <div class="hero-search-bar">
+                <input type="text" placeholder="Search by keyword, university" class="hero-input">
+                <div class="divider-v"></div>
+                <div class="hero-select-group">
+                    <span>All Countries</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="divider-v"></div>
+                <div class="hero-select-group">
+                    <span>Study Level</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="divider-v"></div>
+                <div class="hero-select-group">
+                    <span>Field of Study</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <button class="btn btn-search-orange">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Filter Bar -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search scholarships by keyword, university, or country...">
+                </div>
+            </div>
+            <div class="filter-row">
+                <div class="filter-dropdown">Country / Region <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="filter-dropdown">Field of Study <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="filter-dropdown">Degree Level <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="filter-dropdown">Funding Type <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="filter-dropdown">Deadline <i class="fa-solid fa-chevron-down"></i></div>
+            </div>
+            <div class="filter-actions">
+                <button class="btn btn-primary-dark-sm">Apply Filters</button>
+                <button class="btn btn-outline-clean">Clear All</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="listing-content">
+        <div class="container grid-layout-sidebar">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Quick Filters -->
+                <div class="sidebar-widget">
+                    <h3>Quick Filters</h3>
+                    <ul class="filter-list">
+                        <li>
+                            <label class="check-container">
+                                <i class="fa-solid fa-globe"></i> By Country
+                                <span class="badge-count">156</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label class="check-container">
+                                <i class="fa-solid fa-graduation-cap"></i> By Level
+                                <span class="badge-count">99</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label class="check-container">
+                                <i class="fa-solid fa-dollar-sign"></i> Full Funding
+                                <span class="badge-count">124</span>
+                            </label>
+                        </li>
+                        <li>
+                            <label class="check-container">
+                                <i class="fa-regular fa-clock"></i> Closing Soon
+                                <span class="badge-count">23</span>
+                            </label>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Featured -->
+                <div class="sidebar-widget">
+                    <h3>Featured</h3>
+                    <div class="mini-card">
+                        <div class="mini-header">
+                            <span class="mini-code">GB</span>
+                            <div class="mini-info">
+                                <h4>Gates Cambridge</h4>
+                                <span class="mini-sub">UK</span>
+                            </div>
+                        </div>
+                        <span class="tag tag-mini">Full Funding</span>
+                    </div>
+                    <div class="mini-card">
+                        <div class="mini-header">
+                            <span class="mini-code">GB</span>
+                            <div class="mini-info">
+                                <h4>Rhodes Scholarship</h4>
+                                <span class="mini-sub">UK</span>
+                            </div>
+                        </div>
+                        <span class="tag tag-mini tag-prestigious">Prestigious</span>
+                    </div>
+                    <div class="mini-card">
+                        <div class="mini-header">
+                            <span class="mini-code">EU</span>
+                            <div class="mini-info">
+                                <h4>Erasmus Mundus</h4>
+                                <span class="mini-sub">EU</span>
+                            </div>
+                        </div>
+                        <span class="tag tag-mini tag-joint">Joint Degree</span>
+                    </div>
+                </div>
+
+                <!-- Recently Viewed -->
+                <div class="sidebar-widget">
+                    <h3>Recently Viewed</h3>
+                    <div class="recent-item">
+                        <span class="recent-code">US</span>
+                        <span>Fulbright Program</span>
+                    </div>
+                    <div class="recent-item">
+                        <span class="recent-code">GB</span>
+                        <span>Chevening Scholarship</span>
+                    </div>
+                    <div class="recent-item">
+                        <span class="recent-code">DE</span>
+                        <span>DAAD Scholarship</span>
+                    </div>
+                </div>
+
+                <!-- Stay Updated -->
+                <div class="sidebar-widget">
+                    <h3>Stay Updated</h3>
+                    <p class="sidebar-text">Get weekly scholarship updates straight to your inbox.</p>
+                    <div class="sidebar-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn btn-primary-full">Subscribe</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Grid -->
+            <main class="main-grid">
+                <div class="listing-header">
+                    <p>Showing 1-9 of 320 scholarships</p>
+                    <div class="sort-box">
+                        <select>
+                            <option>Relevance</option>
+                            <option>Deadline</option>
+                        </select>
+                        <div class="view-toggle">
+                            <button class="active"><i class="fa-solid fa-grid-2"></i></button>
+                            <!-- FontAwesome grid icon replacement since grid-2 might not exist in free -->
+                            <button><i class="fa-solid fa-list"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-3-listing">
+                    <!-- Row 1 -->
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Fulbright Foreign Student Program</h3>
+                            <span class="country-code">US</span>
+                        </div>
+                        <p class="org-name">U.S. Department of State</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> United States</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Oct 15, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Chevening Scholarships</h3>
+                            <span class="country-code">GB</span>
+                        </div>
+                        <p class="org-name">UK Government</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> United Kingdom</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Nov 2, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">DAAD Scholarships</h3>
+                            <span class="country-code">DE</span>
+                        </div>
+                        <p class="org-name">German Academic Exchange</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> Germany</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Sep 30, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Australia Awards</h3>
+                            <span class="country-code">AU</span>
+                        </div>
+                        <p class="org-name">Australian Government</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> Australia</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Apr 30, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Vanier Canada Graduate Scholarships</h3>
+                            <span class="country-code">CA</span>
+                        </div>
+                        <p class="org-name">Government of Canada</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> Canada</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Nov 7, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Swiss Government Excellence Scholarships</h3>
+                            <span class="country-code">CH</span>
+                        </div>
+                        <p class="org-name">Swiss Government</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> Switzerland</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Dec 1, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Erasmus Mundus Joint Masters</h3>
+                            <span class="country-code">EU</span>
+                        </div>
+                        <p class="org-name">European Commission</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> Europe</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Jan 15, 2026</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Gates Cambridge Scholarship</h3>
+                            <span class="country-code">GB</span>
+                        </div>
+                        <p class="org-name">University of Cambridge</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> United Kingdom</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Oct 12, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+
+                    <div class="scholarship-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Rhodes Scholarship</h3>
+                            <span class="country-code">GB</span>
+                        </div>
+                        <p class="org-name">University of Oxford</p>
+                        <div class="card-meta">
+                            <div class="meta-item"><i class="fa-solid fa-globe"></i> United Kingdom</div>
+                            <div class="meta-item"><i class="fa-regular fa-calendar"></i> Deadline: Sep 30, 2025</div>
+                        </div>
+                        <div class="tags">
+                            <span class="tag tag-full">Full Funding</span>
+                        </div>
+                        <a href="scholarshipdetail.html" class="btn-card-outline">View Details</a>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <a href="#" class="page-link"><i class="fa-solid fa-chevron-left"></i> Previous</a>
+                    <a href="#" class="page-num active">1</a>
+                    <span class="page-dots">...</span>
+                    <a href="#" class="page-num">36</a>
+                    <a href="#" class="page-link">Next <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- Mini CTA -->
+    <section class="section text-center">
+        <div class="container">
+            <h2>Create a free Scholar Hub account to save <br>and track your favorite scholarships</h2>
+            <div style="margin-top: 1.5rem;">
+                <a href="#" class="btn btn-primary-orange">Sign Up Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter (Reuse) -->
+    <section class="section newsletter-section">
+        <div class="container text-center">
+            <div class="newsletter-icon">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+            <h2>Get weekly updates on new scholarships and deadlines</h2>
+            <p>Never miss out on opportunities. Subscribe to our newsletter for the latest scholarship listings.</p>
+
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p class="small-text">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- Footer (Reuse) -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon white">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span>Scholar Hub</span>
+                </div>
+                <p>Empowering students worldwide to achieve their academic dreams through accessible scholarship
+                    opportunities and resources.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="scholarships.html">Find Scholarships</a></li>
+                    <li><a href="bloglisting.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-legal">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Scholar Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Reusing the feedback script logic
+            const showFeedback = (message) => {
+                const existingToast = document.querySelector('.toast-notification');
+                if (existingToast) existingToast.remove();
+
+                const toast = document.createElement('div');
+                toast.className = 'toast-notification';
+                toast.textContent = message;
+                Object.assign(toast.style, {
+                    position: 'fixed', bottom: '20px', right: '20px',
+                    backgroundColor: '#1f2937', color: '#fff', padding: '12px 24px',
+                    borderRadius: '8px', boxShadow: '0 4px 6px rgba(0,0,0,0.1)',
+                    zIndex: '1000', fontSize: '0.9rem', animation: 'fadeIn 0.3s ease'
+                });
+
+                document.body.appendChild(toast);
+
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    toast.style.transition = 'opacity 0.3s ease';
+                    setTimeout(() => toast.remove(), 300);
+                }, 3000);
+            };
+
+            const style = document.createElement('style');
+            style.innerHTML = `@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }`;
+            document.head.appendChild(style);
+
+            document.querySelectorAll('a[href="#"], .btn, .filter-dropdown, .page-num').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    if (el.getAttribute('href') === '#' || !el.getAttribute('href')) {
+                        e.preventDefault();
+                        const txt = el.textContent.trim().split('\n')[0] || 'Element';
+                        showFeedback(`Clicked: ${txt}`);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
